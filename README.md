@@ -1,9 +1,10 @@
-# Containers-AVL-Tree
+# Containers-AVLTree
+
+[![CI](https://github.com/pharo-containers/Containers-AVLTree/actions/workflows/CI.yml/badge.svg)](https://github.com/pharo-containers/Containers-AVLTree/actions/workflows/CI.yml)
+![Pharo](https://img.shields.io/badge/Pharo-13%20%7C%2014%20%7C%2015-blue)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 A self-balancing AVL Tree implementation providing guaranteed O(log n) performance for all operations. Features automatic rebalancing, range queries, and full Collection protocol compliance.
-
-![Pharo Version](https://img.shields.io/badge/Pharo-10+-blue)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## What is an AVL Tree?
 
@@ -14,7 +15,7 @@ To install `Container-AVL`, go to the Playground (Ctrl+OW) in your [Pharo](https
 ```smalltalk
 Metacello new
   baseline: 'ContainersAVLTree';
-  repository: 'github://pharo-containers/Container-AVL/src';
+  repository: 'github://pharo-containers/Containers-AVLTree:v1.0.0/';
   load
 ```
 
@@ -23,10 +24,10 @@ Metacello new
 ```smalltalk
 spec 
    baseline: 'ContainersAVLTree' 
-   with: [ spec repository: 'github://pharo-containers/Container-AVL/src' ].
+   with: [ spec repository: 'github://pharo-containers/Containers-AVLTree:v1.0.0/' ].
 ```
 
-## Why use Containers-AVL-Tree?
+## Why use Containers-AVLTree?
 
 AVL Trees maintain sorted data with guaranteed efficient operations, perfect for applications requiring consistent performance regardless of input order.
 

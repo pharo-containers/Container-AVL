@@ -11,8 +11,8 @@ Class {
 	#instVars : [
 		'tree'
 	],
-	#category : 'Containers-AVL-Tree-Tests',
-	#package : 'Containers-AVL-Tree-Tests'
+	#category : 'Containers-AVLTree-Tests',
+	#package : 'Containers-AVLTree-Tests'
 }
 
 { #category : 'running' }

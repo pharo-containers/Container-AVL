@@ -1,8 +1,8 @@
 Class {
 	#name : 'CTMockSpecBuilder',
 	#superclass : 'Object',
-	#category : 'Containers-AVL-Tree-Inspector',
-	#package : 'Containers-AVL-Tree-Inspector'
+	#category : 'Containers-AVLTree-Inspector',
+	#package : 'Containers-AVLTree-Inspector'
 }
 
 { #category : 'instance creation' }

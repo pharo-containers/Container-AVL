@@ -12,8 +12,8 @@ Class {
 		'right',
 		'height'
 	],
-	#category : 'Containers-AVL-Tree',
-	#package : 'Containers-AVL-Tree'
+	#category : 'Containers-AVLTree',
+	#package : 'Containers-AVLTree'
 }
 
 { #category : 'instance creation' }

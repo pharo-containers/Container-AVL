@@ -1,6 +1,6 @@
 Extension { #name : 'CTAVLTree' }
 
-{ #category : '*Containers-AVL-Tree-Inspector' }
+{ #category : '*Containers-AVLTree-Inspector' }
 CTAVLTree >> inspectorCanvas: aBuilder [
 	<inspectorPresentationOrder: 90 title: 'AVL'>
 	
@@ -17,7 +17,7 @@ CTAVLTree >> inspectorCanvas: aBuilder [
 		yourself
 ]
 
-{ #category : '*Containers-AVL-Tree-Inspector' }
+{ #category : '*Containers-AVLTree-Inspector' }
 CTAVLTree >> inspectorTree: aBuilder [
 	<inspectorPresentationOrder: 91 title: 'Tree'>
 	^ aBuilder newTree

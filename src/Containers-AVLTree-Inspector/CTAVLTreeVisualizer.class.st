@@ -7,8 +7,8 @@ Class {
 	#instVars : [
 		'tree'
 	],
-	#category : 'Containers-AVL-Tree-Inspector',
-	#package : 'Containers-AVL-Tree-Inspector'
+	#category : 'Containers-AVLTree-Inspector',
+	#package : 'Containers-AVLTree-Inspector'
 }
 
 { #category : 'events' }

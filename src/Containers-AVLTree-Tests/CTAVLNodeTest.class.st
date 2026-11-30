@@ -1,8 +1,8 @@
 Class {
 	#name : 'CTAVLNodeTest',
 	#superclass : 'TestCase',
-	#category : 'Containers-AVL-Tree-Tests',
-	#package : 'Containers-AVL-Tree-Tests'
+	#category : 'Containers-AVLTree-Tests',
+	#package : 'Containers-AVLTree-Tests'
 }
 
 { #category : 'tests' }

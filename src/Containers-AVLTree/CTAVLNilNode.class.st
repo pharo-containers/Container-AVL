@@ -6,8 +6,8 @@ When elements are added to me, I create and return a new CTAVLNode containing th
 Class {
 	#name : 'CTAVLNilNode',
 	#superclass : 'CTAVLAbstractNode',
-	#category : 'Containers-AVL-Tree',
-	#package : 'Containers-AVL-Tree'
+	#category : 'Containers-AVLTree',
+	#package : 'Containers-AVLTree'
 }
 
 { #category : 'adding' }

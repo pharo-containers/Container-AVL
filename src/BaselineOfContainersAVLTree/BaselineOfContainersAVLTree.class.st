@@ -14,20 +14,20 @@ BaselineOfContainersAVLTree >> baseline: spec [
 
 	spec for: #common do: [
 		"Packages"
-		spec package: 'Containers-AVL-Tree'.
+		spec package: 'Containers-AVLTree'.
 		spec
-			package: 'Containers-AVL-Tree-Tests'
-			with: [ spec requires: #( 'Containers-AVL-Tree' ) ].
+			package: 'Containers-AVLTree-Tests'
+			with: [ spec requires: #( 'Containers-AVLTree' ) ].
 		spec
-			package: 'Containers-AVL-Tree-Inspector'
-			with: [ spec requires: #( 'Containers-AVL-Tree' ) ].
+			package: 'Containers-AVLTree-Inspector'
+			with: [ spec requires: #( 'Containers-AVLTree' ) ].
 			
 		"Groups"
-		spec group: 'Tests' with: #( 'Containers-AVL-Tree-Tests' )].
+		spec group: 'Tests' with: #( 'Containers-AVLTree-Tests' )].
 	
 	SystemVersion current major > 11 
-		ifTrue: [ spec group: 'Core' with: #( 'Containers-AVL-Tree' 'Containers-AVL-Tree-Inspector' ) ]
-		ifFalse:[ spec group: 'Core' with: #( 'Containers-AVL-Tree' ) ].
+		ifTrue: [ spec group: 'Core' with: #( 'Containers-AVLTree' 'Containers-AVLTree-Inspector' ) ]
+		ifFalse:[ spec group: 'Core' with: #( 'Containers-AVLTree' ) ].
 
 	spec group: 'default' with: #( 'Core' 'Tests' )  
 ]
